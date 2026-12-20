@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "validate": "tsx scripts/validate.ts",
     "collect": "tsx scripts/collect.ts",
-    "metrics": "tsx scripts/metrics.ts"
+    "metrics": "tsx scripts/metrics.ts",
+    "okrs": "tsx scripts/okrs.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
