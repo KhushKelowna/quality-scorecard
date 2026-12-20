@@ -139,7 +139,13 @@ a merge with green CI stands in for a deployment everywhere, and the report says
 - **REQ-RPT-002:** Every number links to its definition in this file and shows the week it came
   from.
 - **REQ-RPT-003:** A median over fewer than 3 values, or a rate over fewer than 5 items, is
-  marked "low sample".
+  marked "low sample". A trend line needs at least two weeks with a value.
+- **REQ-RPT-004:** A scheduled workflow collects snapshots on Sunday at 22:00 UTC (so the radar
+  is read near the end of the week) and on Monday at 06:00 UTC (so last week becomes final),
+  commits them, and publishes the report to GitHub Pages. A merge to `main` republishes the report
+  from the committed snapshots without collecting.
+- **REQ-RPT-005:** The report shows each OKR status as an icon and a word, never as colour alone,
+  and it reads in light and dark mode and when printed.
 
 ## AI summary (`REQ-SUM`)
 
