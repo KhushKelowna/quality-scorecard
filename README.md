@@ -37,8 +37,8 @@ is computed every week and never typed by hand.
 | --- | --- | --- |
 | 1 | Metric and OKR definitions, config, CI | Done |
 | 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Done |
-| 3 | Metric engine | In review |
-| 4 | OKR scoring | Planned |
+| 3 | Metric engine | Done |
+| 4 | OKR scoring | In review |
 | 5 | Report page on GitHub Pages, weekly workflow | Planned |
 | 6 | Fact-checked AI summary, case study | Planned |
 
@@ -53,7 +53,15 @@ GITHUB_TOKEN=... npm run collect -- --backfill
 
 # Print a week's metrics (default: the latest snapshot).
 npm run metrics -- --week 2026-W51
+
+# Score the OKRs in okrs.yaml against those metrics.
+npm run okrs
 ```
+
+OKR scoring follows REQ-OKR-002 to 005: a **move** key result scores how far it has come from
+baseline to target (0.0 to 1.0), a **hold** key result scores the share of the quarter's weeks it
+stayed on target, and each gets a status of on track, at risk or off track against how much of the
+quarter has passed.
 
 A snapshot holds raw facts for one ISO week: merged pull requests, CI runs on the default branch,
 escaped-defect issues, the radar's tests, the designed and automated cases, and the eval baselines.
