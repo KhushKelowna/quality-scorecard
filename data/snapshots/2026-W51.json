@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "collectedAt": "2026-12-20T22:13:28.023Z",
+  "collectedAt": "2026-12-20T22:44:19.441Z",
   "partial": true,
   "repos": [
     {
@@ -964,6 +964,51 @@
             "firstCommitAt": "2026-12-20T21:49:03Z",
             "mergeCommitSha": "10e9c04b556ae7cffb3136555f0bf5d24a3ab652",
             "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: collectors and weekly snapshots",
+            "createdAt": "2026-12-20T22:15:21Z",
+            "mergedAt": "2026-12-20T22:15:59Z",
+            "firstCommitAt": "2026-12-20T22:14:57Z",
+            "mergeCommitSha": "f2d4f542488ca9e85bfe6d024514fd75efff3146",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 3: metric engine",
+            "createdAt": "2026-12-20T22:18:41Z",
+            "mergedAt": "2026-12-20T22:25:44Z",
+            "firstCommitAt": "2026-12-20T22:18:38Z",
+            "mergeCommitSha": "77359c86b17d06a9f11e5f8571d19f73089b9b0b",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 4: OKR scoring",
+            "createdAt": "2026-12-20T22:27:27Z",
+            "mergedAt": "2026-12-20T22:28:21Z",
+            "firstCommitAt": "2026-12-20T22:27:24Z",
+            "mergeCommitSha": "0df7e7d67aed30187e4946412aed2d3bf1aab6f7",
+            "mergeCi": "success"
+          },
+          {
+            "number": 5,
+            "title": "Milestone 5: report page and weekly workflow",
+            "createdAt": "2026-12-20T22:32:01Z",
+            "mergedAt": "2026-12-20T22:33:03Z",
+            "firstCommitAt": "2026-12-20T22:31:43Z",
+            "mergeCommitSha": "f584caf430bf01343d20f36f0c72c3d295102b3e",
+            "mergeCi": "success"
+          },
+          {
+            "number": 6,
+            "title": "Milestone 6: fact-checked AI summary and case study",
+            "createdAt": "2026-12-20T22:37:23Z",
+            "mergedAt": "2026-12-20T22:40:01Z",
+            "firstCommitAt": "2026-12-20T22:37:07Z",
+            "mergeCommitSha": "dac7ac5a78b5771916ec9dcec489c4b268e33162",
+            "mergeCi": "success"
           }
         ]
       },
@@ -977,6 +1022,41 @@
             "conclusion": "success",
             "startedAt": "2026-12-20T22:08:37Z",
             "updatedAt": "2026-12-20T22:08:56Z"
+          },
+          {
+            "id": 50687330976,
+            "headSha": "f2d4f542488ca9e85bfe6d024514fd75efff3146",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:16:01Z",
+            "updatedAt": "2026-12-20T22:16:25Z"
+          },
+          {
+            "id": 50688365084,
+            "headSha": "77359c86b17d06a9f11e5f8571d19f73089b9b0b",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:25:47Z",
+            "updatedAt": "2026-12-20T22:26:03Z"
+          },
+          {
+            "id": 50688625638,
+            "headSha": "0df7e7d67aed30187e4946412aed2d3bf1aab6f7",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:28:23Z",
+            "updatedAt": "2026-12-20T22:29:06Z"
+          },
+          {
+            "id": 50689132464,
+            "headSha": "f584caf430bf01343d20f36f0c72c3d295102b3e",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:33:06Z",
+            "updatedAt": "2026-12-20T22:33:31Z"
+          },
+          {
+            "id": 50689852580,
+            "headSha": "dac7ac5a78b5771916ec9dcec489c4b268e33162",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:40:04Z",
+            "updatedAt": "2026-12-20T22:40:31Z"
           }
         ]
       },
@@ -987,7 +1067,7 @@
   ],
   "radar": {
     "collected": true,
-    "readAt": "2026-12-20T22:13:28.023Z",
+    "readAt": "2026-12-20T22:44:19.441Z",
     "tests": [
       {
         "project": "flaky-test-radar",
