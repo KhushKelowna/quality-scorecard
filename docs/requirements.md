@@ -76,10 +76,13 @@ a merge with green CI stands in for a deployment everywhere, and the report says
   within 7 days and no other deployment in that repo came between them. A fix deployment can itself
   fail. **Change failure rate** is failed deployments / deployments for the week, counting each
   deployment once, and is reported once its 7 days have passed.
-- **REQ-DORA-004:** The default branch is **red** from the start of a failed CI run until the end
-  of the next successful run on that branch. **Time to restore** is the length of a red period.
+- **REQ-DORA-004:** The default branch is **red** from the start of a failed CI run (`failure`,
+  `timed_out` or `startup_failure`) until the end of the next successful run on that branch. Runs
+  that were cancelled, skipped or are still running neither start nor end a red period. **Time to restore** is the length of a red period.
   The week's value is the median over red periods that ended in the week, in hours. A red period
   still open at the end of the week is shown as "red since" with its start time.
+- **REQ-DORA-006:** A DORA metric is not computed for a week in which any repo's pull requests
+  (REQ-DORA-001 to 003) or CI runs (REQ-DORA-004) were not collected. It names the repos instead.
 - **REQ-DORA-005:** The report does not assign DORA performance bands (elite, high and so on),
   because those thresholds change from year to year and are built for production services.
 
@@ -105,6 +108,8 @@ a merge with green CI stands in for a deployment everywhere, and the report says
   merged pull requests in the automation repo in the week × upkeep minutes per change / 60.
   ROI = (saved − spent) / spent. Both minute values are assumptions (REQ-CFG-002). ROI is not
   shown for a week with nothing spent.
+- **REQ-QM-006:** A metric whose facts were not collected, or that has nothing to count (no
+  scored tests, no red period that ended), has no value and says why. It is never shown as 0.
 
 ## OKRs (`REQ-OKR`)
 
