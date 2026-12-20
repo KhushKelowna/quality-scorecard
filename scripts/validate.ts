@@ -3,7 +3,10 @@ import { METRICS, metricIds } from "../src/lib/catalog.ts";
 import { checkConfig } from "../src/lib/config.ts";
 import { checkOkrs } from "../src/lib/okrs.ts";
 import { checkSnapshotFileNames } from "../src/lib/snapshot-files.ts";
+import { readdir } from "node:fs/promises";
+import { summaryProblem } from "../src/lib/summary/summary.ts";
 import { readSnapshot, readYaml, snapshotFiles } from "./load.ts";
+import { readSummary, SUMMARY_DIR } from "./report-model.ts";
 
 async function main(): Promise<void> {
   const problems: string[] = [];
@@ -23,6 +26,20 @@ async function main(): Promise<void> {
     problems.push(...snapshotProblems.map((p) => `data/snapshots/${name}: ${p}`));
   }
 
+  // REQ-SUM-002, REQ-SUM-003: every stored summary uses only numbers from the facts it was written from.
+  const summaries = (await readdir(SUMMARY_DIR).catch(() => [])).filter((n) => n.endsWith(".json"));
+  for (const name of summaries) {
+    const week = name.replace(/\.json$/, "");
+    try {
+      const stored = await readSummary(week);
+      if (stored?.week !== week) problems.push(`${SUMMARY_DIR}/${name}: week does not match the file name`);
+      const problem = stored ? summaryProblem(stored.text, stored.facts) : null;
+      if (problem) problems.push(`${SUMMARY_DIR}/${name}: ${problem}`);
+    } catch (error) {
+      problems.push(`${SUMMARY_DIR}/${name}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+
   if (problems.length > 0) {
     for (const problem of problems) console.error(problem);
     console.error(`\n${problems.length} problem(s) found.`);
@@ -35,6 +52,7 @@ async function main(): Promise<void> {
   console.log(`okrs.yaml: ${okrs.okrs?.quarter}, ${okrs.okrs?.objectives.length ?? 0} objectives, ${keyResults} key results`);
   console.log(`catalogue: ${METRICS.length} metrics`);
   console.log(`data/snapshots: ${snapshots.length} snapshots`);
+  console.log(`${SUMMARY_DIR}: ${summaries.length} summaries`);
 }
 
 await main();
