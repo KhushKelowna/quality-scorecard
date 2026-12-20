@@ -8,6 +8,10 @@ it reads the repos of an AI-first QA lab and the live
 [Flaky Test Radar](https://github.com/KhushKelowna/flaky-test-radar), computes DORA and quality
 metrics, and scores them against quarterly OKRs.
 
+**Live report:** https://khushkelowna.github.io/quality-scorecard/ (updated every week)
+
+![The scorecard for 2026-W51: the 2027-Q1 OKR table, then DORA and test signal tiles](docs/images/scorecard.png)
+
 Part of the AI-first QA lab:
 [Flaky Test Radar](https://github.com/KhushKelowna/flaky-test-radar) (app under test) ·
 [spec-to-test-cases](https://github.com/KhushKelowna/spec-to-test-cases) (AI test design) ·
@@ -38,8 +42,8 @@ is computed every week and never typed by hand.
 | 1 | Metric and OKR definitions, config, CI | Done |
 | 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Done |
 | 3 | Metric engine | Done |
-| 4 | OKR scoring | In review |
-| 5 | Report page on GitHub Pages, weekly workflow | Planned |
+| 4 | OKR scoring | Done |
+| 5 | Report page on GitHub Pages, weekly workflow | In review |
 | 6 | Fact-checked AI summary, case study | Planned |
 
 ## Run it
@@ -56,7 +60,13 @@ npm run metrics -- --week 2026-W51
 
 # Score the OKRs in okrs.yaml against those metrics.
 npm run okrs
+
+# Build the static report into site/ (open site/index.html).
+npm run build
 ```
+
+The [weekly workflow](.github/workflows/weekly.yml) collects on Sunday at 22:00 UTC and on Monday
+at 06:00 UTC, commits the snapshot, and publishes the report to GitHub Pages.
 
 OKR scoring follows REQ-OKR-002 to 005: a **move** key result scores how far it has come from
 baseline to target (0.0 to 1.0), a **hold** key result scores the share of the quarter's weeks it

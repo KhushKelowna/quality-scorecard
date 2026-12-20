@@ -32,3 +32,6 @@ jobs:
       # REQ-CI-001: config, OKRs and snapshots must be valid to merge.
       - name: Validate config, OKRs and snapshots
         run: npm run validate
+      # REQ-RPT-001: the report must build from the committed snapshots.
+      - name: Build the report
+        run: npm run build
