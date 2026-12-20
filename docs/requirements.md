@@ -151,8 +151,12 @@ a merge with green CI stands in for a deployment everywhere, and the report says
 
 - **REQ-SUM-001:** The executive summary is written by Claude through the Claude Code CLI
   (`claude -p`) with `CLAUDE_CODE_OAUTH_TOKEN`. No API key or per-use billing.
-- **REQ-SUM-002:** Every number in the summary must match a value in that week's metrics, after
-  the same rounding. A summary with any other number fails the build.
+- **REQ-SUM-002:** Claude gets the week's facts written exactly as the report writes them, and
+  every number in the summary must appear in those facts. A summary that is empty, uses markdown or
+  states any other number (one the model worked out itself, for example) fails the build.
+- **REQ-SUM-003:** The summary is stored in `data/summaries/<week>.json` with the facts it was
+  written from, so anyone can check it. The report shows it only while the week's facts are still
+  the same. Without `CLAUDE_CODE_OAUTH_TOKEN` the report is published without a summary.
 
 ## Continuous integration (`REQ-CI`)
 
