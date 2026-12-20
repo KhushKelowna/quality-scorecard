@@ -15,7 +15,8 @@
     "validate": "tsx scripts/validate.ts",
     "collect": "tsx scripts/collect.ts",
     "metrics": "tsx scripts/metrics.ts",
-    "okrs": "tsx scripts/okrs.ts"
+    "okrs": "tsx scripts/okrs.ts",
+    "build": "tsx scripts/build-site.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
