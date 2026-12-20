@@ -1,7 +1,54 @@
 # quality-scorecard
 
-A weekly quality scorecard for leadership, built with Claude Code. It reads real data from the
-repos of an AI-first QA lab and the live [Flaky Test Radar](https://github.com/KhushKelowna/flaky-test-radar),
-computes DORA and quality metrics, and scores them against OKRs.
+A weekly quality scorecard for leadership, built with Claude Code.
 
-Work in progress. See [`docs/requirements.md`](docs/requirements.md) for how every number is made.
+Engineering leaders don't read test logs. They want to know whether the team ships faster, whether
+quality holds, and whether the quarter's goals are on track. This repo answers that from real data:
+it reads the repos of an AI-first QA lab and the live
+[Flaky Test Radar](https://github.com/KhushKelowna/flaky-test-radar), computes DORA and quality
+metrics, and scores them against quarterly OKRs.
+
+Part of the AI-first QA lab:
+[Flaky Test Radar](https://github.com/KhushKelowna/flaky-test-radar) (app under test) ·
+[spec-to-test-cases](https://github.com/KhushKelowna/spec-to-test-cases) (AI test design) ·
+[flaky-test-radar-e2e](https://github.com/KhushKelowna/flaky-test-radar-e2e) (automation and self-healing) ·
+[qa-radar-mcp](https://github.com/KhushKelowna/qa-radar-mcp) (MCP server) ·
+[qa-team-kit](https://github.com/KhushKelowna/qa-team-kit) (Claude Code plugin) ·
+[qa-ai-evals](https://github.com/KhushKelowna/qa-ai-evals) (AI evaluations).
+
+## What it measures
+
+Every number has a written definition in [`docs/requirements.md`](docs/requirements.md).
+
+| Area | Metrics | Source |
+| --- | --- | --- |
+| Delivery (DORA) | Deployments, lead time for changes, change failure rate, time to restore | GitHub pull requests and CI runs |
+| Test signal | Flaky rate, tests with no flaky score | Flaky Test Radar's read API |
+| Escapes | Escaped defects | GitHub issues labelled `escaped-defect` |
+| Automation | Coverage of designed cases, P1 coverage, test ROI | flaky-test-radar-e2e |
+| AI quality | Retrieval hit@5, answer and agent pass rates, designer coverage, judge agreement | qa-ai-evals baselines |
+
+Quarterly goals live in [`okrs.yaml`](okrs.yaml). Each key result points at a metric, so progress
+is computed every week and never typed by hand.
+
+## Status
+
+| Milestone | What it adds | State |
+| --- | --- | --- |
+| 1 | Metric and OKR definitions, config, CI | In review |
+| 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Planned |
+| 3 | Metric engine | Planned |
+| 4 | OKR scoring | Planned |
+| 5 | Report page on GitHub Pages, weekly workflow | Planned |
+| 6 | Fact-checked AI summary, case study | Planned |
+
+## Run it
+
+```sh
+npm ci
+npm run lint && npm run typecheck && npm test && npm run validate
+```
+
+## License
+
+MIT

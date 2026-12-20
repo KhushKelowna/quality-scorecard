@@ -1,0 +1,34 @@
+# What the scorecard reads (REQ-CFG-001). Checked by `npm run validate`.
+
+# The first week with data: the lab's first commit was on 2026-12-17.
+firstWeek: 2026-W51
+
+radar:
+  baseUrl: https://flaky-test-radar.vercel.app
+  # demo-shop is left out: it holds generated demo data, not real test runs.
+  projects:
+    - flaky-test-radar
+    - flaky-test-radar-e2e
+    - qa-ai-evals
+
+repos:
+  - { owner: KhushKelowna, name: flaky-test-radar, role: app }
+  - { owner: KhushKelowna, name: flaky-test-radar-e2e, role: automation }
+  - { owner: KhushKelowna, name: spec-to-test-cases, role: test-design }
+  - { owner: KhushKelowna, name: qa-ai-evals, role: evals }
+  - { owner: KhushKelowna, name: qa-radar-mcp, role: tooling }
+  - { owner: KhushKelowna, name: qa-team-kit, role: tooling }
+  - { owner: KhushKelowna, name: quality-scorecard, role: tooling }
+
+# Numbers that are estimated, not measured (REQ-CFG-002). The report shows them next to test ROI.
+assumptions:
+  manualMinutesPerCase:
+    value: 6
+    why: >-
+      Planning estimate for running one scripted web or API test case by hand, including setup
+      and recording the result. Not measured.
+  upkeepMinutesPerChange:
+    value: 60
+    why: >-
+      Planning estimate for the time one merged change to the automation repo takes, including
+      review. Not measured.
