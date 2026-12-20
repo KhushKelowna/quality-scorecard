@@ -75,6 +75,16 @@ describe("checkConfig", () => {
     ]);
   });
 
+  it("REQ-CFG-001: defaults each repo's CI workflow to ci.yml and accepts another file", () => {
+    const raw = valid();
+    (raw.repos as Record<string, unknown>[])[4] = { owner: "acme", name: "mcp", role: "tooling", ciWorkflow: "build.yaml" };
+    const { config } = checkConfig(raw);
+    expect(config?.repos[0]?.ciWorkflow).toBe("ci.yml");
+    expect(config?.repos[4]?.ciWorkflow).toBe("build.yaml");
+    (raw.repos as Record<string, unknown>[])[4] = { owner: "acme", name: "mcp", role: "tooling", ciWorkflow: "../x" };
+    expect(checkConfig(raw).problems).toEqual([expect.stringMatching(/^repos\.4\.ciWorkflow: /)]);
+  });
+
   it("reports a file that is not an object", () => {
     expect(checkConfig("nope").problems).toEqual([expect.stringMatching(/^\(root\): /)]);
   });
@@ -84,6 +94,6 @@ describe("repoWithRole", () => {
   it("REQ-CFG-003: finds the one repo with a role", () => {
     const { config } = checkConfig(valid());
     if (!config) throw new Error("expected a valid config");
-    expect(repoWithRole(config, "automation")).toEqual({ owner: "acme", name: "e2e", role: "automation" });
+    expect(repoWithRole(config, "automation")).toEqual({ owner: "acme", name: "e2e", role: "automation", ciWorkflow: "ci.yml" });
   });
 });
