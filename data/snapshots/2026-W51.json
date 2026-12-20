@@ -1,0 +1,2275 @@
+{
+  "week": "2026-W51",
+  "collectedAt": "2026-12-20T22:13:28.023Z",
+  "partial": true,
+  "repos": [
+    {
+      "owner": "KhushKelowna",
+      "name": "flaky-test-radar",
+      "role": "app",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: scaffold, CLAUDE.md, specs and CI",
+            "createdAt": "2026-12-17T19:40:57Z",
+            "mergedAt": "2026-12-17T19:41:50Z",
+            "firstCommitAt": "2026-12-17T19:35:09Z",
+            "mergeCommitSha": "8bac6c5d36b6346696b7176c7462ad6dcdf29404",
+            "mergeCi": "failure"
+          },
+          {
+            "number": 2,
+            "title": "fix(ci): generate route types before type check",
+            "createdAt": "2026-12-17T19:42:47Z",
+            "mergedAt": "2026-12-17T19:44:37Z",
+            "firstCommitAt": "2026-12-17T19:42:44Z",
+            "mergeCommitSha": "8b977112a04b56c2818ac34f4430f718c8b3ae46",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 2: ingest API for JUnit XML and Playwright JSON",
+            "createdAt": "2026-12-17T19:51:40Z",
+            "mergedAt": "2026-12-17T19:54:50Z",
+            "firstCommitAt": "2026-12-17T19:46:52Z",
+            "mergeCommitSha": "bc98737cfdcb509b6b320afc2cee4ce20885dd0e",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 3: flaky score algorithm",
+            "createdAt": "2026-12-17T20:00:25Z",
+            "mergedAt": "2026-12-17T20:01:48Z",
+            "firstCommitAt": "2026-12-17T19:59:24Z",
+            "mergeCommitSha": "9ef99aa935d37354a3ba6ab47bffb985e87725d5",
+            "mergeCi": "success"
+          },
+          {
+            "number": 5,
+            "title": "docs(specs): confirm flaky score clarifications",
+            "createdAt": "2026-12-17T20:04:06Z",
+            "mergedAt": "2026-12-17T20:05:34Z",
+            "firstCommitAt": "2026-12-17T20:04:04Z",
+            "mergeCommitSha": "1c2a262614682c02ba627eec92f2fed8d0d47e32",
+            "mergeCi": "success"
+          },
+          {
+            "number": 6,
+            "title": "Milestone 4: dashboard and test detail pages",
+            "createdAt": "2026-12-17T20:09:57Z",
+            "mergedAt": "2026-12-17T20:10:55Z",
+            "firstCommitAt": "2026-12-17T20:06:24Z",
+            "mergeCommitSha": "841679eb27d86e7cf92c438ca89604b876ac201f",
+            "mergeCi": "success"
+          },
+          {
+            "number": 7,
+            "title": "Milestone 5: demo data, daily refresh and Vercel deploy setup",
+            "createdAt": "2026-12-17T20:17:59Z",
+            "mergedAt": "2026-12-17T20:19:32Z",
+            "firstCommitAt": "2026-12-17T20:17:13Z",
+            "mergeCommitSha": "b3a82218587a7e102f11d556f7914e716b970d82",
+            "mergeCi": "success"
+          },
+          {
+            "number": 8,
+            "title": "docs: link the live demo",
+            "createdAt": "2026-12-17T21:43:58Z",
+            "mergedAt": "2026-12-17T21:46:06Z",
+            "firstCommitAt": "2026-12-17T21:43:56Z",
+            "mergeCommitSha": "d54c3198380f2f776abeecab23bc5a73817e158f",
+            "mergeCi": "success"
+          },
+          {
+            "number": 9,
+            "title": "feat: GitHub Action to upload test results (milestone 6)",
+            "createdAt": "2026-12-17T21:52:54Z",
+            "mergedAt": "2026-12-17T21:53:59Z",
+            "firstCommitAt": "2026-12-17T21:49:27Z",
+            "mergeCommitSha": "7db933d5cab0f4fb84f93311b9ce411668a53ac9",
+            "mergeCi": "success"
+          },
+          {
+            "number": 10,
+            "title": "fix: require ASCII for chosen API tokens",
+            "createdAt": "2026-12-17T22:22:07Z",
+            "mergedAt": "2026-12-17T22:23:05Z",
+            "firstCommitAt": "2026-12-17T22:21:52Z",
+            "mergeCommitSha": "9154faf9d4e22f39fd91fd722eeb98f25acecd18",
+            "mergeCi": "success"
+          },
+          {
+            "number": 11,
+            "title": "fix: explain a pass-rate chart with only one day of data",
+            "createdAt": "2026-12-17T22:33:30Z",
+            "mergedAt": "2026-12-17T22:34:33Z",
+            "firstCommitAt": "2026-12-17T22:32:33Z",
+            "mergeCommitSha": "279d93c63dc3b8d3b78689aecfacaa5e9802ee45",
+            "mergeCi": "success"
+          },
+          {
+            "number": 12,
+            "title": "feat: Expo mobile companion app and read API (milestone 7)",
+            "createdAt": "2026-12-17T22:42:53Z",
+            "mergedAt": "2026-12-17T22:44:06Z",
+            "firstCommitAt": "2026-12-17T22:36:40Z",
+            "mergeCommitSha": "62095f2a43aab9243823aed7bd6da004463ba5d9",
+            "mergeCi": "success"
+          },
+          {
+            "number": 13,
+            "title": "fix: three defects found by the e2e regression suite",
+            "createdAt": "2026-12-18T00:51:37Z",
+            "mergedAt": "2026-12-18T00:55:46Z",
+            "firstCommitAt": "2026-12-18T00:49:00Z",
+            "mergeCommitSha": "300c732298a6d638985505227c42ee65a3bf5244",
+            "mergeCi": "success"
+          },
+          {
+            "number": 14,
+            "title": "chore: rename the filter button's data-testid (self-healing demo)",
+            "createdAt": "2026-12-18T02:55:44Z",
+            "mergedAt": "2026-12-18T03:00:04Z",
+            "firstCommitAt": "2026-12-18T02:55:32Z",
+            "mergeCommitSha": "1071da626b82e0c7b67ab09178cfc8806f94dc2a",
+            "mergeCi": "success"
+          },
+          {
+            "number": 15,
+            "title": "ci: register the qa-ai-evals project for flaky evals",
+            "createdAt": "2026-12-19T07:19:02Z",
+            "mergedAt": "2026-12-19T17:10:07Z",
+            "firstCommitAt": "2026-12-19T07:18:52Z",
+            "mergeCommitSha": "19a591aa46e97411256c87ffcb00c4c4296641ec",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50141156017,
+            "headSha": "8bac6c5d36b6346696b7176c7462ad6dcdf29404",
+            "conclusion": "failure",
+            "startedAt": "2026-12-17T19:41:53Z",
+            "updatedAt": "2026-12-17T19:42:14Z"
+          },
+          {
+            "id": 50141708162,
+            "headSha": "8b977112a04b56c2818ac34f4430f718c8b3ae46",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T19:44:40Z",
+            "updatedAt": "2026-12-17T19:45:14Z"
+          },
+          {
+            "id": 50143717181,
+            "headSha": "bc98737cfdcb509b6b320afc2cee4ce20885dd0e",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T19:54:53Z",
+            "updatedAt": "2026-12-17T19:55:40Z"
+          },
+          {
+            "id": 50145084421,
+            "headSha": "9ef99aa935d37354a3ba6ab47bffb985e87725d5",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T20:01:50Z",
+            "updatedAt": "2026-12-17T20:02:51Z"
+          },
+          {
+            "id": 50145833425,
+            "headSha": "1c2a262614682c02ba627eec92f2fed8d0d47e32",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T20:05:37Z",
+            "updatedAt": "2026-12-17T20:06:19Z"
+          },
+          {
+            "id": 50146899961,
+            "headSha": "841679eb27d86e7cf92c438ca89604b876ac201f",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T20:10:58Z",
+            "updatedAt": "2026-12-17T20:11:54Z"
+          },
+          {
+            "id": 50148603040,
+            "headSha": "b3a82218587a7e102f11d556f7914e716b970d82",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T20:19:35Z",
+            "updatedAt": "2026-12-17T20:20:25Z"
+          },
+          {
+            "id": 50165271131,
+            "headSha": "d54c3198380f2f776abeecab23bc5a73817e158f",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T21:46:09Z",
+            "updatedAt": "2026-12-17T21:46:58Z"
+          },
+          {
+            "id": 50166739135,
+            "headSha": "7db933d5cab0f4fb84f93311b9ce411668a53ac9",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T22:19:59Z",
+            "updatedAt": "2026-12-17T22:20:49Z"
+          },
+          {
+            "id": 50172159819,
+            "headSha": "9154faf9d4e22f39fd91fd722eeb98f25acecd18",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T22:28:12Z",
+            "updatedAt": "2026-12-17T22:29:19Z"
+          },
+          {
+            "id": 50174210239,
+            "headSha": "279d93c63dc3b8d3b78689aecfacaa5e9802ee45",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T22:34:36Z",
+            "updatedAt": "2026-12-17T22:35:22Z"
+          },
+          {
+            "id": 50175893753,
+            "headSha": "62095f2a43aab9243823aed7bd6da004463ba5d9",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T22:44:09Z",
+            "updatedAt": "2026-12-17T22:45:25Z"
+          },
+          {
+            "id": 50196741622,
+            "headSha": "300c732298a6d638985505227c42ee65a3bf5244",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T00:55:49Z",
+            "updatedAt": "2026-12-18T00:56:45Z"
+          },
+          {
+            "id": 50213710698,
+            "headSha": "1071da626b82e0c7b67ab09178cfc8806f94dc2a",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T03:00:06Z",
+            "updatedAt": "2026-12-18T03:01:17Z"
+          },
+          {
+            "id": 50515487238,
+            "headSha": "19a591aa46e97411256c87ffcb00c4c4296641ec",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T17:10:09Z",
+            "updatedAt": "2026-12-19T17:11:17Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "flaky-test-radar-e2e",
+      "role": "automation",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: Playwright scaffold, guardrails and PR smoke tests",
+            "createdAt": "2026-12-18T00:27:07Z",
+            "mergedAt": "2026-12-18T00:37:31Z",
+            "firstCommitAt": "2026-12-18T00:26:50Z",
+            "mergeCommitSha": "e82b013f0564659bf8c3aab567ab8c71e6079c97",
+            "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: regression suite against the app in Docker, results to the radar",
+            "createdAt": "2026-12-18T00:53:34Z",
+            "mergedAt": "2026-12-18T00:55:53Z",
+            "firstCommitAt": "2026-12-18T00:53:12Z",
+            "mergeCommitSha": "42016c08ea7a3e8775a17c6eacd2abb7e08dc082",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "chore: milestone 2 follow-up (app pin, CLAUDE.md fix)",
+            "createdAt": "2026-12-18T00:56:51Z",
+            "mergedAt": "2026-12-18T01:02:25Z",
+            "firstCommitAt": "2026-12-18T00:55:56Z",
+            "mergeCommitSha": "e2cf8c5e69abb0b921fdddd67d9c3e02069d4dc7",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 3: label an issue automate, Claude opens a PR with the test",
+            "createdAt": "2026-12-18T01:10:01Z",
+            "mergedAt": "2026-12-18T02:33:31Z",
+            "firstCommitAt": "2026-12-18T01:09:44Z",
+            "mergeCommitSha": "1dc55652ec95c5765139c5fc07d64f4bf1ebad74",
+            "mergeCi": "success"
+          },
+          {
+            "number": 8,
+            "title": "fix: open the automate PR before the Claude App token is revoked",
+            "createdAt": "2026-12-18T02:40:49Z",
+            "mergedAt": "2026-12-18T02:43:25Z",
+            "firstCommitAt": "2026-12-18T02:40:46Z",
+            "mergeCommitSha": "2d245bf46a57d0cbc8f1d46f1352ae7300c6b27b",
+            "mergeCi": "success"
+          },
+          {
+            "number": 9,
+            "title": "fix: push the automate branch through origin",
+            "createdAt": "2026-12-18T02:48:42Z",
+            "mergedAt": "2026-12-18T02:51:37Z",
+            "firstCommitAt": "2026-12-18T02:48:31Z",
+            "mergeCommitSha": "75f16566c52f6a90f5d05904cd4682bd51136cff",
+            "mergeCi": "success"
+          },
+          {
+            "number": 10,
+            "title": "test: automate TC-INGEST-002",
+            "createdAt": "2026-12-18T02:54:22Z",
+            "mergedAt": "2026-12-18T02:56:43Z",
+            "firstCommitAt": "2026-12-18T02:54:19Z",
+            "mergeCommitSha": "b933d2edf14cbb1018cf8a94b0927014b25b3c2b",
+            "mergeCi": "success"
+          },
+          {
+            "number": 11,
+            "title": "feat: nightly live run with self-healing locator PRs (milestone 4)",
+            "createdAt": "2026-12-18T02:54:52Z",
+            "mergedAt": "2026-12-18T03:00:02Z",
+            "firstCommitAt": "2026-12-18T02:54:26Z",
+            "mergeCommitSha": "65ad85fafc3f121c896bc741fad4788377da194d",
+            "mergeCi": "failure"
+          },
+          {
+            "number": 12,
+            "title": "test: automate TC-INGEST-003",
+            "createdAt": "2026-12-18T02:59:09Z",
+            "mergedAt": "2026-12-18T03:09:56Z",
+            "firstCommitAt": "2026-12-18T02:59:07Z",
+            "mergeCommitSha": "f489f0b29560cb210978b6fe88bc7a1d9e8ce398",
+            "mergeCi": "success"
+          },
+          {
+            "number": 13,
+            "title": "test: Appium tests of the Expo app on Android (milestone 5)",
+            "createdAt": "2026-12-18T03:00:30Z",
+            "mergedAt": "2026-12-18T05:05:07Z",
+            "firstCommitAt": "2026-12-18T02:59:46Z",
+            "mergeCommitSha": "4f703ac289420ccfab956ff01749afc277f1efc5",
+            "mergeCi": "success"
+          },
+          {
+            "number": 15,
+            "title": "fix(heal): use the app's new data-testids",
+            "createdAt": "2026-12-18T03:03:52Z",
+            "mergedAt": "2026-12-18T03:07:34Z",
+            "firstCommitAt": "2026-12-18T03:03:50Z",
+            "mergeCommitSha": "fda4ff576b55d7e9f2ea2ec099ac01e530f32d53",
+            "mergeCi": "success"
+          },
+          {
+            "number": 16,
+            "title": "test: automate TC-INGEST-010",
+            "createdAt": "2026-12-18T03:12:10Z",
+            "mergedAt": "2026-12-18T04:24:38Z",
+            "firstCommitAt": "2026-12-18T03:12:08Z",
+            "mergeCommitSha": "c8963a721a1414cdcd75cd4a0c951805bc6fd3e5",
+            "mergeCi": "success"
+          },
+          {
+            "number": 17,
+            "title": "docs: how this was built with Claude Code (milestone 6)",
+            "createdAt": "2026-12-18T05:05:25Z",
+            "mergedAt": "2026-12-18T05:07:38Z",
+            "firstCommitAt": "2026-12-18T04:25:30Z",
+            "mergeCommitSha": "0470ac0e3198f5e2c9eeaca9b666f1cb2569a514",
+            "mergeCi": "success"
+          },
+          {
+            "number": 18,
+            "title": "test: TC-DASH-019 colour contrast check with axe-core",
+            "createdAt": "2026-12-18T16:01:11Z",
+            "mergedAt": "2026-12-18T17:55:10Z",
+            "firstCommitAt": "2026-12-18T16:00:47Z",
+            "mergeCommitSha": "5467295804630115be996d3c5802c8dcb4224a60",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50194016819,
+            "headSha": "e82b013f0564659bf8c3aab567ab8c71e6079c97",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T00:37:33Z",
+            "updatedAt": "2026-12-18T00:38:20Z"
+          },
+          {
+            "id": 50196757026,
+            "headSha": "42016c08ea7a3e8775a17c6eacd2abb7e08dc082",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T00:55:56Z",
+            "updatedAt": "2026-12-18T00:57:49Z"
+          },
+          {
+            "id": 50197704324,
+            "headSha": "e2cf8c5e69abb0b921fdddd67d9c3e02069d4dc7",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T01:02:28Z",
+            "updatedAt": "2026-12-18T01:04:12Z"
+          },
+          {
+            "id": 50210344272,
+            "headSha": "1dc55652ec95c5765139c5fc07d64f4bf1ebad74",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T02:33:34Z",
+            "updatedAt": "2026-12-18T02:35:28Z"
+          },
+          {
+            "id": 50211607544,
+            "headSha": "2d245bf46a57d0cbc8f1d46f1352ae7300c6b27b",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T02:43:28Z",
+            "updatedAt": "2026-12-18T02:45:13Z"
+          },
+          {
+            "id": 50212668790,
+            "headSha": "75f16566c52f6a90f5d05904cd4682bd51136cff",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T02:51:40Z",
+            "updatedAt": "2026-12-18T02:53:21Z"
+          },
+          {
+            "id": 50213304744,
+            "headSha": "b933d2edf14cbb1018cf8a94b0927014b25b3c2b",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T02:56:45Z",
+            "updatedAt": "2026-12-18T02:58:23Z"
+          },
+          {
+            "id": 50213704787,
+            "headSha": "65ad85fafc3f121c896bc741fad4788377da194d",
+            "conclusion": "failure",
+            "startedAt": "2026-12-18T03:00:04Z",
+            "updatedAt": "2026-12-18T03:01:53Z"
+          },
+          {
+            "id": 50214722029,
+            "headSha": "fda4ff576b55d7e9f2ea2ec099ac01e530f32d53",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T03:07:36Z",
+            "updatedAt": "2026-12-18T03:09:28Z"
+          },
+          {
+            "id": 50215019967,
+            "headSha": "f489f0b29560cb210978b6fe88bc7a1d9e8ce398",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T03:09:59Z",
+            "updatedAt": "2026-12-18T03:11:46Z"
+          },
+          {
+            "id": 50224447710,
+            "headSha": "c8963a721a1414cdcd75cd4a0c951805bc6fd3e5",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T04:24:40Z",
+            "updatedAt": "2026-12-18T04:26:29Z"
+          },
+          {
+            "id": 50229467443,
+            "headSha": "4f703ac289420ccfab956ff01749afc277f1efc5",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T05:05:10Z",
+            "updatedAt": "2026-12-18T05:06:56Z"
+          },
+          {
+            "id": 50229793532,
+            "headSha": "0470ac0e3198f5e2c9eeaca9b666f1cb2569a514",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T05:07:41Z",
+            "updatedAt": "2026-12-18T05:09:35Z"
+          },
+          {
+            "id": 50354661399,
+            "headSha": "5467295804630115be996d3c5802c8dcb4224a60",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T21:39:02Z",
+            "updatedAt": "2026-12-18T21:40:50Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "spec-to-test-cases",
+      "role": "test-design",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: scaffold, test case format and validator",
+            "createdAt": "2026-12-17T23:14:55Z",
+            "mergedAt": "2026-12-17T23:29:16Z",
+            "firstCommitAt": "2026-12-17T23:10:42Z",
+            "mergeCommitSha": "3c813db6510d4d0907cdb3afbc793ce41dbde730",
+            "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: rule files for test design, naming, priority, risk and confidence",
+            "createdAt": "2026-12-17T23:31:58Z",
+            "mergedAt": "2026-12-17T23:34:49Z",
+            "firstCommitAt": "2026-12-17T23:30:40Z",
+            "mergeCommitSha": "76c4afeb3497e0fc431d70506f025d862d37a6e4",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 3: test-designer subagent, /design-tests skill and ingest test cases",
+            "createdAt": "2026-12-17T23:38:31Z",
+            "mergedAt": "2026-12-17T23:40:53Z",
+            "firstCommitAt": "2026-12-17T23:35:29Z",
+            "mergeCommitSha": "5fe4799ecff93ae02339259bbf515f2d7eb099fe",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 4: test-reviewer subagent, /review-tests skill and all specs covered",
+            "createdAt": "2026-12-17T23:46:46Z",
+            "mergedAt": "2026-12-17T23:48:21Z",
+            "firstCommitAt": "2026-12-17T23:41:27Z",
+            "mergeCommitSha": "73c8691eba178500378fbff6bff314318a7caea2",
+            "mergeCi": "success"
+          },
+          {
+            "number": 5,
+            "title": "Milestone 5: traceability matrix",
+            "createdAt": "2026-12-17T23:51:01Z",
+            "mergedAt": "2026-12-17T23:52:33Z",
+            "firstCommitAt": "2026-12-17T23:48:40Z",
+            "mergeCommitSha": "5acc4bacb8df9efc7fd8d5d9b4d466dfaa8c556b",
+            "mergeCi": "success"
+          },
+          {
+            "number": 6,
+            "title": "Milestone 6: coverage dashboard on GitHub Pages",
+            "createdAt": "2026-12-17T23:55:33Z",
+            "mergedAt": "2026-12-18T00:03:00Z",
+            "firstCommitAt": "2026-12-17T23:53:00Z",
+            "mergeCommitSha": "1e2e3db4e09aa946af198f3d9562c4033e48020e",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50183456607,
+            "headSha": "3c813db6510d4d0907cdb3afbc793ce41dbde730",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T23:29:19Z",
+            "updatedAt": "2026-12-17T23:29:36Z"
+          },
+          {
+            "id": 50184383962,
+            "headSha": "76c4afeb3497e0fc431d70506f025d862d37a6e4",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T23:34:51Z",
+            "updatedAt": "2026-12-17T23:35:10Z"
+          },
+          {
+            "id": 50185346853,
+            "headSha": "5fe4799ecff93ae02339259bbf515f2d7eb099fe",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T23:40:55Z",
+            "updatedAt": "2026-12-17T23:41:11Z"
+          },
+          {
+            "id": 50186510592,
+            "headSha": "73c8691eba178500378fbff6bff314318a7caea2",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T23:48:23Z",
+            "updatedAt": "2026-12-17T23:48:36Z"
+          },
+          {
+            "id": 50187147223,
+            "headSha": "5acc4bacb8df9efc7fd8d5d9b4d466dfaa8c556b",
+            "conclusion": "success",
+            "startedAt": "2026-12-17T23:52:35Z",
+            "updatedAt": "2026-12-17T23:52:56Z"
+          },
+          {
+            "id": 50188710363,
+            "headSha": "1e2e3db4e09aa946af198f3d9562c4033e48020e",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T00:03:03Z",
+            "updatedAt": "2026-12-18T00:03:28Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-ai-evals",
+      "role": "evals",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: pinned sources and golden datasets",
+            "createdAt": "2026-12-19T04:31:11Z",
+            "mergedAt": "2026-12-19T04:33:51Z",
+            "firstCommitAt": "2026-12-19T04:30:58Z",
+            "mergeCommitSha": "7ede5f8a7386319b616dc692a0a598c3b98b15c9",
+            "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: Ask the specs and retrieval evals",
+            "createdAt": "2026-12-19T04:36:49Z",
+            "mergedAt": "2026-12-19T04:37:24Z",
+            "firstCommitAt": "2026-12-19T04:36:35Z",
+            "mergeCommitSha": "9083c6573c4be076bf87a50035099dbbbed3d876",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 3: Claude provider and LLM-as-judge",
+            "createdAt": "2026-12-19T04:44:55Z",
+            "mergedAt": "2026-12-19T04:52:20Z",
+            "firstCommitAt": "2026-12-19T04:44:35Z",
+            "mergeCommitSha": "7079c70aaa30d0d572bddf4025e82f1ac22c34ac",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 4: check the judge against human labels",
+            "createdAt": "2026-12-19T04:56:27Z",
+            "mergedAt": "2026-12-19T05:00:47Z",
+            "firstCommitAt": "2026-12-19T04:56:24Z",
+            "mergeCommitSha": "862e5b7f9f576817c69fab9df4a24005906a639a",
+            "mergeCi": "success"
+          },
+          {
+            "number": 5,
+            "title": "Milestone 5: test designer and triage agent evals",
+            "createdAt": "2026-12-19T05:11:56Z",
+            "mergedAt": "2026-12-19T17:09:16Z",
+            "firstCommitAt": "2026-12-19T05:02:08Z",
+            "mergeCommitSha": "fa5cbd4421dd1804e685f9dc1340754bf1362245",
+            "mergeCi": "cancelled"
+          },
+          {
+            "number": 6,
+            "title": "Milestone 6: weekly regression gate and flaky evals",
+            "createdAt": "2026-12-19T07:15:24Z",
+            "mergedAt": "2026-12-19T17:09:44Z",
+            "firstCommitAt": "2026-12-19T05:02:08Z",
+            "mergeCommitSha": "aa31d54a4049e945ff4704c59f56f79ebab96c39",
+            "mergeCi": "success"
+          },
+          {
+            "number": 7,
+            "title": "Judge validation results: 50 owner labels",
+            "createdAt": "2026-12-20T08:26:52Z",
+            "mergedAt": "2026-12-20T08:32:03Z",
+            "firstCommitAt": "2026-12-20T08:26:48Z",
+            "mergeCommitSha": "0ffa05feeed9cebeaa3bfcc47883570f812b2bac",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50443957170,
+            "headSha": "7ede5f8a7386319b616dc692a0a598c3b98b15c9",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T04:33:54Z",
+            "updatedAt": "2026-12-19T04:34:16Z"
+          },
+          {
+            "id": 50444287044,
+            "headSha": "9083c6573c4be076bf87a50035099dbbbed3d876",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T04:37:26Z",
+            "updatedAt": "2026-12-19T04:37:49Z"
+          },
+          {
+            "id": 50445643190,
+            "headSha": "7079c70aaa30d0d572bddf4025e82f1ac22c34ac",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T04:52:22Z",
+            "updatedAt": "2026-12-19T04:52:57Z"
+          },
+          {
+            "id": 50446412243,
+            "headSha": "862e5b7f9f576817c69fab9df4a24005906a639a",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T05:00:49Z",
+            "updatedAt": "2026-12-19T05:01:39Z"
+          },
+          {
+            "id": 50515394385,
+            "headSha": "fa5cbd4421dd1804e685f9dc1340754bf1362245",
+            "conclusion": "cancelled",
+            "startedAt": "2026-12-19T17:09:19Z",
+            "updatedAt": "2026-12-19T17:09:50Z"
+          },
+          {
+            "id": 50515445035,
+            "headSha": "aa31d54a4049e945ff4704c59f56f79ebab96c39",
+            "conclusion": "success",
+            "startedAt": "2026-12-19T17:09:47Z",
+            "updatedAt": "2026-12-19T17:10:19Z"
+          },
+          {
+            "id": 50602303310,
+            "headSha": "0ffa05feeed9cebeaa3bfcc47883570f812b2bac",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T08:32:05Z",
+            "updatedAt": "2026-12-20T08:32:46Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-radar-mcp",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: test results tools",
+            "createdAt": "2026-12-18T15:58:11Z",
+            "mergedAt": "2026-12-18T17:53:49Z",
+            "firstCommitAt": "2026-12-18T15:57:59Z",
+            "mergeCommitSha": "b418073031f00f06682a9404d2f4a3caa4341b0d",
+            "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: duplicate bug search",
+            "createdAt": "2026-12-18T19:00:50Z",
+            "mergedAt": "2026-12-18T20:10:07Z",
+            "firstCommitAt": "2026-12-18T19:00:35Z",
+            "mergeCommitSha": "6ba006a2acb0ddd57725b35da3c8fcadde0c0616",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 3: Claude Code wiring",
+            "createdAt": "2026-12-18T20:13:43Z",
+            "mergedAt": "2026-12-18T20:17:22Z",
+            "firstCommitAt": "2026-12-18T20:13:30Z",
+            "mergeCommitSha": "a7c2f4c00942941a47496c27f3845b4153aab894",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 4: README with a live triage walkthrough",
+            "createdAt": "2026-12-18T20:19:33Z",
+            "mergedAt": "2026-12-18T20:20:52Z",
+            "firstCommitAt": "2026-12-18T20:19:29Z",
+            "mergeCommitSha": "82ca62d0fdfbd23d51c50aadfd8f23fb94677e43",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50354417615,
+            "headSha": "b418073031f00f06682a9404d2f4a3caa4341b0d",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T17:53:52Z",
+            "updatedAt": "2026-12-18T17:54:39Z"
+          },
+          {
+            "id": 50378799805,
+            "headSha": "6ba006a2acb0ddd57725b35da3c8fcadde0c0616",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:10:10Z",
+            "updatedAt": "2026-12-18T20:10:42Z"
+          },
+          {
+            "id": 50380061304,
+            "headSha": "a7c2f4c00942941a47496c27f3845b4153aab894",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:17:25Z",
+            "updatedAt": "2026-12-18T20:18:01Z"
+          },
+          {
+            "id": 50380657031,
+            "headSha": "82ca62d0fdfbd23d51c50aadfd8f23fb94677e43",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:20:55Z",
+            "updatedAt": "2026-12-18T20:21:29Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-team-kit",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: plugin marketplace scaffold and CI",
+            "createdAt": "2026-12-18T15:55:52Z",
+            "mergedAt": "2026-12-18T17:54:06Z",
+            "firstCommitAt": "2026-12-18T15:55:40Z",
+            "mergeCommitSha": "f5b7e461d150cda073763fc62286b4fc8cf8a841",
+            "mergeCi": "success"
+          },
+          {
+            "number": 2,
+            "title": "Milestone 2: test design agents, skills, rules and bundled validator",
+            "createdAt": "2026-12-18T17:59:49Z",
+            "mergedAt": "2026-12-18T18:53:00Z",
+            "firstCommitAt": "2026-12-18T17:59:31Z",
+            "mergeCommitSha": "c15dbe3ab0f38a6469cff76bbe4f693c86fc0491",
+            "mergeCi": "success"
+          },
+          {
+            "number": 3,
+            "title": "Milestone 3: guardrail hook for test code",
+            "createdAt": "2026-12-18T18:56:12Z",
+            "mergedAt": "2026-12-18T20:10:44Z",
+            "firstCommitAt": "2026-12-18T18:55:55Z",
+            "mergeCommitSha": "53da5fc5ca0248616046cf28157e0202e488d256",
+            "mergeCi": "success"
+          },
+          {
+            "number": 4,
+            "title": "Milestone 4: automate, heal and bug report skills",
+            "createdAt": "2026-12-18T20:14:59Z",
+            "mergedAt": "2026-12-18T20:17:38Z",
+            "firstCommitAt": "2026-12-18T20:14:42Z",
+            "mergeCommitSha": "90d1d6df4b84b37ceb836053e5e72c3b40095177",
+            "mergeCi": "success"
+          },
+          {
+            "number": 5,
+            "title": "Milestone 5: end-to-end demo and finished README",
+            "createdAt": "2026-12-18T20:20:00Z",
+            "mergedAt": "2026-12-18T20:21:20Z",
+            "firstCommitAt": "2026-12-18T20:19:57Z",
+            "mergeCommitSha": "e614c61a2f35c82ecdf514463495fefac8bc135f",
+            "mergeCi": "success"
+          },
+          {
+            "number": 6,
+            "title": "Demo: real end-to-end run, and fix the hook it caught",
+            "createdAt": "2026-12-18T20:21:59Z",
+            "mergedAt": "2026-12-18T21:26:19Z",
+            "firstCommitAt": "2026-12-18T20:19:49Z",
+            "mergeCommitSha": "f4866dc285c91557f9aa74c3b1e62069d8695556",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50354468555,
+            "headSha": "f5b7e461d150cda073763fc62286b4fc8cf8a841",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T17:54:09Z",
+            "updatedAt": "2026-12-18T17:54:35Z"
+          },
+          {
+            "id": 50365274152,
+            "headSha": "c15dbe3ab0f38a6469cff76bbe4f693c86fc0491",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T18:53:03Z",
+            "updatedAt": "2026-12-18T18:53:32Z"
+          },
+          {
+            "id": 50378907296,
+            "headSha": "53da5fc5ca0248616046cf28157e0202e488d256",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:10:46Z",
+            "updatedAt": "2026-12-18T20:11:14Z"
+          },
+          {
+            "id": 50380102664,
+            "headSha": "90d1d6df4b84b37ceb836053e5e72c3b40095177",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:17:40Z",
+            "updatedAt": "2026-12-18T20:18:06Z"
+          },
+          {
+            "id": 50380738941,
+            "headSha": "e614c61a2f35c82ecdf514463495fefac8bc135f",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T20:21:23Z",
+            "updatedAt": "2026-12-18T20:21:55Z"
+          },
+          {
+            "id": 50391763657,
+            "headSha": "f4866dc285c91557f9aa74c3b1e62069d8695556",
+            "conclusion": "success",
+            "startedAt": "2026-12-18T21:26:21Z",
+            "updatedAt": "2026-12-18T21:26:51Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "quality-scorecard",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": [
+          {
+            "number": 1,
+            "title": "Milestone 1: metric and OKR definitions, config, CI",
+            "createdAt": "2026-12-20T21:49:16Z",
+            "mergedAt": "2026-12-20T22:08:34Z",
+            "firstCommitAt": "2026-12-20T21:49:03Z",
+            "mergeCommitSha": "10e9c04b556ae7cffb3136555f0bf5d24a3ab652",
+            "mergeCi": "success"
+          }
+        ]
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": [
+          {
+            "id": 50686520583,
+            "headSha": "10e9c04b556ae7cffb3136555f0bf5d24a3ab652",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:08:37Z",
+            "updatedAt": "2026-12-20T22:08:56Z"
+          }
+        ]
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    }
+  ],
+  "radar": {
+    "collected": true,
+    "readAt": "2026-12-20T22:13:28.023Z",
+    "tests": [
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000608jswwdsmetd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000508jsccheu3pr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000e08jsvnzpjfzq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000f08jsij49d1mx",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000g08js4m00xk19",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000h08js6g4g9lei",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000i08js9efkv738",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000d08jsjdkqa8x5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000j08jsyef38xfh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000k08jsqku8e0q1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000l08js2o0pvfe6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000m08js5xj19966",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000n08jszl1nkbng",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000o08jsu898ul9p",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000208jssbukk0zc",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6a000008js65d80xha",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000108jsj6nmg4r2",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001a08jskahp940k",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001808jsd9k3niw4",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001908js89mq3oeq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001708jsfn035r7p",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001d08jsy3cmsv7a",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001c08jsxwxixehi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001b08jsa14xtw1y",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000708jsapnl3atz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000c08js1sb33wnt",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000b08jsiwfn2cgd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000a08jssmx5hbmi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000808jslydtjjx6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000908js30zr8a4j",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000v08jsd4xc5g4m",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000s08js6hn8mwd5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000p08jsjspapykh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000w08jslrj3whlr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000x08jslzyt0aok",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000q08jsfri7qcv9",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000r08jsn962oosr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000t08jswye1icsa",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000u08jsdi4y377h",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000y08jszv5c6h8q",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001308jswe0v6zy2",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001408jsmca2j7gh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001508jsesrtlm3v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n001008jsv3fhyt0q",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001108js8qvga9ht",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000z08jsylkwzj10",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001208jsyctf5na0",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001608jsqorrqcw8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001n08jsncj09wq3",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001o08js9d02hrcf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001r08jspsk3lz7x",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001s08jsg6cspkms",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001u08js7sqanc5z",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001t08jsnn5f6utz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001v08jsye4fwg5v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001w08js0qzal3sk",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001q08js6z5pfl0z",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001p08jsl4fkjjuf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001x08jsr7x5ytaq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000408js8rbsf4p1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000308js7g7w4ach",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001i08jsemq8copn",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001f08js7lv474ic",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001e08jsldq89xpa",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001g08jsnq3sxpf5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001h08jsglkckop6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001g08iij29l00tg",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001f08iitv1ipiyq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001e08iil4drh9k8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005a08jsxfhvtp0e",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005808jsv1mw2x2n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005908js55g0lobn",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001j08js56s1z7zy",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001k08js5gawv14m",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001l08js3gusucxf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001m08js7t0d5fdl",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001i08ii2jnye3qo",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001j08iigvna1txu",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001h08iieaymjx0v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000e08l3w8ke4jjx",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000f08l3lwicm2qe",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000g08l3wfdj2l7o",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000h08l3v82ggf0n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000i08l3xmn3d2tu",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000j08l3o9uyaytf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000w08l3w0ztelec",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000x08l3ci389ynd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000y08l3haybvs7n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000z08l33faz1u2e",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000l08l3q6s0qbqc",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000n08l3rl7si66w",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000o08l3oqarngbb",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000p08l31nzefywv",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000q08l3a0ajbfd1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i001008l3osdqf9p5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000m08l3w7ercf67",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i001108l3v3h12flo",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000d08l3ujb8788u",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000k08l3ate1a2xt",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000s08l34szxyjvz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000808l3pzu785t0",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000t08l37nd0gngy",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000u08l3zvevx8in",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000v08l3pyus33u8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000008l3jxqxkah1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000108l346uupu84",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000208l3sdxdufhf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000308l3dl6skcxb",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000408l38j74g1b1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000508l3xf0df2iv",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000908l3o3lx51ol",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000608l3gzserggi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000708l38c5gecv5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000a08l3yxgicwp1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000b08l3gyww9m98",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000c08l3afoe0uad",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000r08l32i9wf4nq",
+        "score": null,
+        "label": null
+      }
+    ]
+  },
+  "automation": {
+    "collected": true,
+    "commit": "5467295804630115be996d3c5802c8dcb4224a60",
+    "designed": [
+      {
+        "id": "TC-DASH-001",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-003",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-DASH-004",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-006",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-007",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-DASH-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-010",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-011",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-DASH-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-013",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-014",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-015",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-DASH-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-019",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-003",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-004",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-005",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-007",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-002",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-003",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-007",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-009",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-010",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-012",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-014",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-015",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-019",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-020",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-021",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-022",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-023",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-024",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-025",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-026",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-027",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-028",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-029",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-030",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-031",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-032",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-033",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-034",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-035",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-036",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-037",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-038",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-039",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-040",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-041",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-042",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-043",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-044",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-045",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-046",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-047",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-048",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-049",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-050",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-051",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-052",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-053",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-054",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-055",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-056",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-057",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-003",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-007",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-MOB-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-010",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-014",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-015",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-016",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-017",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-MOB-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-002",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-003",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-007",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-010",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-014",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-015",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-019",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-020",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-021",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-022",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-023",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-024",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-025",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-026",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-027",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-028",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-029",
+        "priority": "P2"
+      }
+    ],
+    "automated": [
+      "TC-DASH-001",
+      "TC-DASH-002",
+      "TC-DASH-003",
+      "TC-DASH-004",
+      "TC-DASH-005",
+      "TC-DASH-006",
+      "TC-DASH-007",
+      "TC-DASH-008",
+      "TC-DASH-009",
+      "TC-DASH-010",
+      "TC-DASH-011",
+      "TC-DASH-012",
+      "TC-DASH-013",
+      "TC-DASH-014",
+      "TC-DASH-015",
+      "TC-DASH-016",
+      "TC-DASH-017",
+      "TC-DASH-018",
+      "TC-DASH-019",
+      "TC-GEN-001",
+      "TC-GEN-002",
+      "TC-GEN-003",
+      "TC-GEN-005",
+      "TC-GEN-006",
+      "TC-GEN-007",
+      "TC-INGEST-002",
+      "TC-INGEST-003",
+      "TC-INGEST-010",
+      "TC-MOB-001",
+      "TC-MOB-002",
+      "TC-MOB-004",
+      "TC-MOB-008",
+      "TC-MOB-009",
+      "TC-MOB-010",
+      "TC-MOB-011",
+      "TC-MOB-012",
+      "TC-MOB-013",
+      "TC-MOB-014",
+      "TC-MOB-015",
+      "TC-MOB-016",
+      "TC-MOB-017",
+      "TC-SCORE-005"
+    ]
+  },
+  "evals": {
+    "collected": true,
+    "commit": "0ffa05feeed9cebeaa3bfcc47883570f812b2bac",
+    "retrievalHitAt5": 0.943,
+    "answerPassRate": 0.844,
+    "agentPassRate": 1,
+    "designerCoverage": 0.979,
+    "judgeKappa": 0.26
+  }
+}
