@@ -11,6 +11,8 @@ export interface KeyResultScore {
   metric: string;
   kind: KeyResult["kind"];
   target: number;
+  /** For a hold: which side of the target counts. */
+  direction?: "atLeast" | "atMost";
   /** The metric's value in the reported week. */
   current: number | null;
   score: number | null;
@@ -98,7 +100,7 @@ export function scoreOkrs(input: ScoreInput): OkrReport {
             ? "the quarter has not started"
             : (metric?.note ?? "no week in the quarter has a value yet")
           : undefined;
-      return { ...base, score, status: statusOf("hold", score, elapsed), held: { weeks: held, of: valued.length }, ...(note ? { note } : {}) };
+      return { ...base, direction: kr.direction, score, status: statusOf("hold", score, elapsed), held: { weeks: held, of: valued.length }, ...(note ? { note } : {}) };
     });
     const scores = keyResults.map((k) => k.score).filter((s): s is number => s !== null);
     const score = scores.length === 0 ? null : roundScore(scores.reduce((a, b) => a + b, 0) / scores.length);
