@@ -121,12 +121,16 @@ a merge with green CI stands in for a deployment everywhere, and the report says
   score is (current − baseline) / (target − baseline), kept between 0 and 1 and rounded to one
   decimal place. A baseline equal to its target is an error.
 - **REQ-OKR-003:** A **hold** key result must stay at or above (or at or below) its target every
-  week. Its score is the share of the quarter's weeks so far in which it held.
+  week. Its score is the share of the quarter's weeks so far in which it held, counting only weeks
+  where its metric has a value. A week belongs to the quarter its Monday falls in.
 - **REQ-OKR-004:** A key result whose metric has no value this week has no score, not a score of
   0. An objective's score is the mean of its key results that have a score.
 - **REQ-OKR-005:** A key result is **on track** when its score is at least the share of the
   quarter that has passed, **at risk** when it is within 0.25 below that, and **off track**
-  below that. At the end of the quarter, 0.7 or more counts as achieved.
+  below that. A hold key result is instead on track while it has held every week, at risk while its score is
+  0.7 or more, and off track below that. Before the quarter
+  starts, every key result is **not started**, and a move key result still shows its score as a
+  preview. Once the quarter has ended, 0.7 or more is **achieved** and less is **missed**.
 
 ## Report (`REQ-RPT`)
 
