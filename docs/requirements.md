@@ -13,7 +13,8 @@ written `2026-W51`.
 
 ## Configuration (`REQ-CFG`)
 
-- **REQ-CFG-001:** `scorecard.yaml` lists the repos to read (owner, name, the role each plays),
+- **REQ-CFG-001:** `scorecard.yaml` lists the repos to read (owner, name, the role each plays,
+  and optionally its CI workflow file),
   the radar's base URL and the radar projects to include, the first week to report on, and the
   assumptions used by test ROI. It is checked against a schema, and each problem names the path
   inside the file.
@@ -28,17 +29,35 @@ written `2026-W51`.
 
 - **REQ-SNAP-001:** A snapshot holds the raw facts for one week and is stored as
   `data/snapshots/<week>.json` (for example `data/snapshots/2026-W51.json`). It is checked
-  against a schema when written and when read.
-- **REQ-SNAP-002:** A snapshot stores facts (merged pull requests, CI runs on the default branch,
-  issues, radar tests, eval results, test case counts), not metrics. Metrics are computed from
-  snapshots, so a corrected formula re-computes every past week.
+  against a schema when written and when read, and its `week` matches its file name.
+- **REQ-SNAP-002:** A snapshot stores facts, not metrics. Metrics are computed from snapshots, so
+  a corrected formula re-computes every past week. For each repo it stores:
+  - the pull requests merged into the default branch during the week: number, title, when it was
+    opened and merged, its first commit's time, its merge commit and how CI ended on that commit;
+  - the runs of the repo's CI workflow (`ci.yml` unless `scorecard.yaml` says otherwise) started
+    on the default branch by a push during the week: commit, result, start and end time;
+  - every issue labelled `escaped-defect`, with when it was opened and closed, or that the repo
+    has no such label.
+  It also stores the radar's tests (REQ-SNAP-006), the designed and automated test cases from the
+  `automation` repo, and the eval results from the `evals` repo, both read at the last commit
+  on the default branch before the end of the week (or before now, for the current week).
 - **REQ-SNAP-003:** Collectors only read. They never write to GitHub or the radar. Their `fetch`
-  is injectable, and tests use recorded fixtures, never the network.
-- **REQ-SNAP-004:** `npm run collect -- --backfill` builds every finished week from the first
-  week in `scorecard.yaml`. A fact that cannot be read for a past week (the radar only serves
-  its current state) is stored as not collected, never as zero.
+  is injectable, and tests use recorded fixtures, never the network. GitHub requests send
+  `GITHUB_TOKEN` when it is set.
+- **REQ-SNAP-004:** `npm run collect` collects the current week. `--backfill` also collects
+  every finished week from the first week in `scorecard.yaml` that has no snapshot yet, and
+  `--week <week>` collects one week. A fact that cannot be read is stored as not collected, with
+  the reason, never as zero.
 - **REQ-SNAP-005:** A snapshot for a finished week is never rewritten unless `--force` is given.
-  The current, unfinished week is rewritten on every run and marked partial.
+  The current, unfinished week is rewritten on every run and marked partial. A partial snapshot
+  of a week that has since finished is rewritten once, as final.
+- **REQ-SNAP-006:** The radar only serves its current state, so its tests (ID, project, score and
+  label as the radar returns them) are read only for the current week. When a partial snapshot
+  becomes final, it keeps the radar facts it already had. A finished week with no earlier
+  partial snapshot has the radar marked not collected.
+- **REQ-SNAP-007:** A test case is automated when a test title in the `automation` repo's
+  `tests/` starts with its ID and a colon, written as `test("TC-DASH-001: …"` (the call may span
+  lines). Designed cases are those in its `cases/*.yaml`, each with its ID and priority.
 
 ## DORA metrics (`REQ-DORA`)
 
@@ -75,10 +94,8 @@ a merge with green CI stands in for a deployment everywhere, and the report says
   repo: a bug found after its change was merged. The week's value is the number opened in the week,
   and the report also shows how many are still open. A repo without the label is shown as "not
   tracked", never as zero.
-- **REQ-QM-003:** **Automation coverage** is automated cases / designed cases. Designed cases are
-  the cases in flaky-test-radar-e2e's pinned `cases/` copy. A case is automated when a test title
-  in that repo's `tests/` starts with its ID and a colon (`TC-DASH-001: …`). The report also shows
-  coverage for P1 cases alone.
+- **REQ-QM-003:** **Automation coverage** is automated cases / designed cases, as collected
+  under REQ-SNAP-007. The report also shows coverage for P1 cases alone.
 - **REQ-QM-004:** **AI eval quality** is read from qa-ai-evals' committed `baselines/` at the
   default branch as it stood at the end of the week: retrieval hit@5, answer pass rate, triage
   agent pass rate, test designer coverage, and the judge's agreement with human labels (Cohen's

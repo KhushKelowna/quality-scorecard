@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate": "tsx scripts/validate.ts"
+    "validate": "tsx scripts/validate.ts",
+    "collect": "tsx scripts/collect.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

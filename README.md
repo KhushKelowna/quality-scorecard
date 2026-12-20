@@ -35,8 +35,8 @@ is computed every week and never typed by hand.
 
 | Milestone | What it adds | State |
 | --- | --- | --- |
-| 1 | Metric and OKR definitions, config, CI | In review |
-| 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Planned |
+| 1 | Metric and OKR definitions, config, CI | Done |
+| 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | In review |
 | 3 | Metric engine | Planned |
 | 4 | OKR scoring | Planned |
 | 5 | Report page on GitHub Pages, weekly workflow | Planned |
@@ -47,7 +47,14 @@ is computed every week and never typed by hand.
 ```sh
 npm ci
 npm run lint && npm run typecheck && npm test && npm run validate
+
+# Read GitHub and the radar into data/snapshots/<week>.json (read-only).
+GITHUB_TOKEN=... npm run collect -- --backfill
 ```
+
+A snapshot holds raw facts for one ISO week: merged pull requests, CI runs on the default branch,
+escaped-defect issues, the radar's tests, the designed and automated cases, and the eval baselines.
+Anything that could not be read is stored as "not collected" with the reason, never as zero.
 
 ## License
 

@@ -21,7 +21,14 @@ const configSchema = z.object({
     projects: z.array(name).min(1, "list at least one radar project"),
   }),
   repos: z
-    .array(z.object({ owner: name, name, role: z.enum(ROLES) }))
+    .array(
+      z.object({
+        owner: name,
+        name,
+        role: z.enum(ROLES),
+        ciWorkflow: z.string().regex(/^[\w.-]+\.ya?ml$/, "name a workflow file such as ci.yml").default("ci.yml"),
+      }),
+    )
     .min(1),
   assumptions: z.object({
     manualMinutesPerCase: assumption,
