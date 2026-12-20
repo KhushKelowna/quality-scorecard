@@ -1,0 +1,70 @@
+name: Weekly scorecard
+
+# REQ-RPT-004: collect the week's facts, commit the snapshot, and publish the report to GitHub Pages.
+on:
+  schedule:
+    # Sunday 22:00 UTC: the week is almost over, and the radar is read for it (REQ-SNAP-006).
+    - cron: "0 22 * * 0"
+    # Monday 06:00 UTC: last week becomes final and the new week starts.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+  # A merge to main republishes the report from the committed snapshots without collecting.
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly-scorecard
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Read-only: GitHub's API with this run's token, and the radar's public read API (REQ-SNAP-003).
+      - name: Collect snapshots
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run collect -- --backfill
+      - name: Validate
+        run: npm run validate
+      - name: Commit snapshots
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots
+          if git diff --cached --quiet; then
+            echo "No snapshot changes."
+          else
+            git commit -m "chore: weekly snapshot $(date -u +%G-W%V)"
+            git push
+          fi
+      - name: Build the report
+        run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
