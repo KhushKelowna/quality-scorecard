@@ -36,8 +36,8 @@ is computed every week and never typed by hand.
 | Milestone | What it adds | State |
 | --- | --- | --- |
 | 1 | Metric and OKR definitions, config, CI | Done |
-| 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | In review |
-| 3 | Metric engine | Planned |
+| 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Done |
+| 3 | Metric engine | In review |
 | 4 | OKR scoring | Planned |
 | 5 | Report page on GitHub Pages, weekly workflow | Planned |
 | 6 | Fact-checked AI summary, case study | Planned |
@@ -50,6 +50,9 @@ npm run lint && npm run typecheck && npm test && npm run validate
 
 # Read GitHub and the radar into data/snapshots/<week>.json (read-only).
 GITHUB_TOKEN=... npm run collect -- --backfill
+
+# Print a week's metrics (default: the latest snapshot).
+npm run metrics -- --week 2026-W51
 ```
 
 A snapshot holds raw facts for one ISO week: merged pull requests, CI runs on the default branch,
