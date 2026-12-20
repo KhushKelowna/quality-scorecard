@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "collectedAt": "2026-12-20T22:44:19.441Z",
+  "collectedAt": "2026-12-20T22:59:06.914Z",
   "partial": true,
   "repos": [
     {
@@ -1009,6 +1009,15 @@
             "firstCommitAt": "2026-12-20T22:37:07Z",
             "mergeCommitSha": "dac7ac5a78b5771916ec9dcec489c4b268e33162",
             "mergeCi": "success"
+          },
+          {
+            "number": 7,
+            "title": "fix: fact-check dates in the AI summary as whole values",
+            "createdAt": "2026-12-20T22:46:42Z",
+            "mergedAt": "2026-12-20T22:48:16Z",
+            "firstCommitAt": "2026-12-20T22:46:31Z",
+            "mergeCommitSha": "f19b2c6200cadfdbd4d77f2dc5e2c0e89ac2ab43",
+            "mergeCi": "success"
           }
         ]
       },
@@ -1057,6 +1066,13 @@
             "conclusion": "success",
             "startedAt": "2026-12-20T22:40:04Z",
             "updatedAt": "2026-12-20T22:40:31Z"
+          },
+          {
+            "id": 50690703133,
+            "headSha": "f19b2c6200cadfdbd4d77f2dc5e2c0e89ac2ab43",
+            "conclusion": "success",
+            "startedAt": "2026-12-20T22:48:18Z",
+            "updatedAt": "2026-12-20T22:48:43Z"
           }
         ]
       },
@@ -1067,7 +1083,7 @@
   ],
   "radar": {
     "collected": true,
-    "readAt": "2026-12-20T22:44:19.441Z",
+    "readAt": "2026-12-20T22:59:06.914Z",
     "tests": [
       {
         "project": "flaky-test-radar",
