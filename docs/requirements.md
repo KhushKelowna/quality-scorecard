@@ -153,7 +153,9 @@ a merge with green CI stands in for a deployment everywhere, and the report says
   (`claude -p`) with `CLAUDE_CODE_OAUTH_TOKEN`. No API key or per-use billing.
 - **REQ-SUM-002:** Claude gets the week's facts written exactly as the report writes them, and
   every number in the summary must appear in those facts. A summary that is empty, uses markdown or
-  states any other number (one the model worked out itself, for example) fails the build.
+  states any other number (one the model worked out itself, for example) fails the build. A date,
+  ISO week or quarter (`2026-12-27`, `2026-W51`, `2027-Q1`) counts as one value and must appear in
+  the facts whole.
 - **REQ-SUM-003:** The summary is stored in `data/summaries/<week>.json` with the facts it was
   written from, so anyone can check it. The report shows it only while the week's facts are still
   the same. Without `CLAUDE_CODE_OAUTH_TOKEN` the report is published without a summary.

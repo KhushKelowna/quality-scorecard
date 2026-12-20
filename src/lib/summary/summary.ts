@@ -9,6 +9,7 @@ export const SYSTEM_PROMPT = [
   "Write exactly three sentences of plain text: no markdown, no lists, no headings.",
   "Use only the facts you are given. Every number you write must appear in the facts exactly as written there.",
   "Never compute a number of your own: no sums, differences, averages or new percentages.",
+  "Write dates, weeks and quarters exactly as the facts write them, and never comment on the facts themselves.",
   "Say what went well, what needs attention, and where data is missing or the sample is small.",
 ].join(" ");
 
@@ -47,14 +48,22 @@ export function buildFacts(input: FactsInput): string {
   return lines.join("\n");
 }
 
+/** Dates (2026-12-27), ISO weeks (2026-W51) and quarters (2027-Q1) are one value each, so a changed year is caught. */
+const VALUE = /\d{4}-\d{2}-\d{2}|\d{4}-[WQ]\d{1,2}|\d+(?:\.\d+)?/g;
+
 function numbersIn(text: string): string[] {
-  return [...text.replace(/(\d),(\d{3})\b/g, "$1$2").matchAll(/\d+(?:\.\d+)?/g)].map((m) => m[0]);
+  return [...text.replace(/(\d),(\d{3})\b/g, "$1$2").matchAll(VALUE)].map((m) => m[0]);
+}
+
+/** Plain numbers compare by value (5 and 5.0 match); dates, weeks and quarters as written. */
+function key(value: string): string {
+  return /^\d+(?:\.\d+)?$/.test(value) ? String(Number(value)) : value;
 }
 
 /** REQ-SUM-002: the numbers in the summary that are not in the facts it was given. */
 export function unsupportedNumbers(summary: string, facts: string): string[] {
-  const allowed = new Set(numbersIn(facts).map((n) => String(Number(n))));
-  return [...new Set(numbersIn(summary).filter((n) => !allowed.has(String(Number(n)))))];
+  const allowed = new Set(numbersIn(facts).map(key));
+  return [...new Set(numbersIn(summary).filter((n) => !allowed.has(key(n))))];
 }
 
 /** Returns why a summary cannot be published, or null when it can. */

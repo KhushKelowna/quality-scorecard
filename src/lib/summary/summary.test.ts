@@ -46,6 +46,14 @@ describe("unsupportedNumbers", () => {
     expect(unsupportedNumbers("88 cases are left to automate and coverage is 32%.", facts)).toEqual(["88", "32"]);
   });
 
+  it("REQ-SUM-002: reads a date, ISO week or quarter as one value, so a changed year is caught", () => {
+    const withDate = "Change failure rate: final on 2026-12-27. Week 2026-W51, OKRs for 2027-Q1.";
+    expect(unsupportedNumbers("Final on 2026-12-27 for 2026-W51 and 2027-Q1.", withDate)).toEqual([]);
+    // The first live summary wrote 2027-12-27: every part is in the facts, the date is not.
+    expect(unsupportedNumbers("Final only after 2027-12-27.", withDate)).toEqual(["2027-12-27"]);
+    expect(unsupportedNumbers("Week 2027-W51.", withDate)).toEqual(["2027-W51"]);
+  });
+
   it("reads thousands separators as one number", () => {
     expect(unsupportedNumbers("1,284 runs", "1284 runs")).toEqual([]);
   });
