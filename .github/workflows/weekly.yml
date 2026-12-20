@@ -52,6 +52,26 @@ jobs:
             git commit -m "chore: weekly snapshot $(date -u +%G-W%V)"
             git push
           fi
+      # REQ-SUM-001: the summary runs on the owner's plan. Without the token it is skipped.
+      # REQ-SUM-002: a summary with a number that is not in the facts fails here, after the snapshot is safe.
+      - name: Install Claude Code
+        if: github.event_name != 'push'
+        run: npm install -g @anthropic-ai/claude-code@2.1.353
+      - name: Write the summary
+        if: github.event_name != 'push'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: npm run summarize
+      - name: Commit the summary
+        if: github.event_name != 'push'
+        run: |
+          if [ -d data/summaries ]; then git add data/summaries; fi
+          if git diff --cached --quiet; then
+            echo "No summary changes."
+          else
+            git commit -m "chore: weekly summary $(date -u +%G-W%V)"
+            git push
+          fi
       - name: Build the report
         run: npm run build
       - uses: actions/configure-pages@v5

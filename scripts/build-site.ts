@@ -2,39 +2,32 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { parseArgs } from "node:util";
-import { scoreOkrs } from "../src/lib/okr-score.ts";
 import { renderSite } from "../src/lib/report/render.ts";
 import { extractRequirements } from "../src/lib/report/requirements.ts";
-import { loadConfig, loadOkrs, loadSnapshots, metricsByWeek } from "./load.ts";
+import { usableSummary } from "../src/lib/summary/summary.ts";
+import { loadWeek, readSummary } from "./report-model.ts";
 
 const OUT = "site";
 const SOURCE_URL = "https://github.com/KhushKelowna/quality-scorecard";
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: { week: { type: "string" } } });
-  const [config, okrs, snapshots, requirementsMd] = await Promise.all([
-    loadConfig(),
-    loadOkrs(),
-    loadSnapshots(),
-    readFile("docs/requirements.md", "utf8"),
-  ]);
-  const week = values.week ?? snapshots.at(-1)?.week;
-  const snapshot = snapshots.find((s) => s.week === week);
-  if (!week || !snapshot) throw new Error(week ? `no snapshot for ${week}` : "no snapshots yet: run npm run collect");
-
   const now = new Date();
-  const metrics = metricsByWeek(config, snapshots);
+  const model = await loadWeek(values.week, now);
+  const summary = usableSummary(await readSummary(model.week), model.facts);
+
   const pages = renderSite({
-    week,
-    partial: snapshot.partial,
+    week: model.week,
+    partial: model.snapshot.partial,
     generatedAt: now.toISOString(),
-    metricsByWeek: metrics,
-    okrs: scoreOkrs({ okrs, metricsByWeek: metrics, week, now }),
-    snapshot,
-    snapshots,
-    assumptions: config.assumptions,
-    requirements: extractRequirements(requirementsMd),
+    metricsByWeek: model.metricsByWeek,
+    okrs: model.okrs,
+    snapshot: model.snapshot,
+    snapshots: model.snapshots,
+    assumptions: model.config.assumptions,
+    requirements: extractRequirements(await readFile("docs/requirements.md", "utf8")),
     sourceUrl: SOURCE_URL,
+    ...(summary ? { summary } : {}),
   });
 
   await rm(OUT, { recursive: true, force: true });
@@ -44,7 +37,7 @@ async function main(): Promise<void> {
     await writeFile(file, html);
   }
   await writeFile(join(OUT, ".nojekyll"), "");
-  console.log(`${OUT}/: ${Object.keys(pages).length} pages for ${week}`);
+  console.log(`${OUT}/: ${Object.keys(pages).length} pages for ${model.week}${summary ? ", with the summary" : ", no summary"}`);
 }
 
 await main();

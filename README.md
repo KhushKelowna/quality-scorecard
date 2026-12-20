@@ -32,6 +32,9 @@ Every number has a written definition in [`docs/requirements.md`](docs/requireme
 | Automation | Coverage of designed cases, P1 coverage, test ROI | flaky-test-radar-e2e |
 | AI quality | Retrieval hit@5, answer and agent pass rates, designer coverage, judge agreement | qa-ai-evals baselines |
 
+Read [How this scorecard reports quality to leadership](docs/case-study.md) for the reasoning
+behind it and what the first week showed.
+
 Quarterly goals live in [`okrs.yaml`](okrs.yaml). Each key result points at a metric, so progress
 is computed every week and never typed by hand.
 
@@ -43,8 +46,8 @@ is computed every week and never typed by hand.
 | 2 | Collectors and weekly snapshots, backfilled from 2026-12-17 | Done |
 | 3 | Metric engine | Done |
 | 4 | OKR scoring | Done |
-| 5 | Report page on GitHub Pages, weekly workflow | In review |
-| 6 | Fact-checked AI summary, case study | Planned |
+| 5 | Report page on GitHub Pages, weekly workflow | Done |
+| 6 | Fact-checked AI summary, case study | In review |
 
 ## Run it
 
@@ -65,6 +68,8 @@ npm run okrs
 npm run build
 ```
 
+## How it works
+
 The [weekly workflow](.github/workflows/weekly.yml) collects on Sunday at 22:00 UTC and on Monday
 at 06:00 UTC, commits the snapshot, and publishes the report to GitHub Pages.
 
@@ -76,6 +81,19 @@ quarter has passed.
 A snapshot holds raw facts for one ISO week: merged pull requests, CI runs on the default branch,
 escaped-defect issues, the radar's tests, the designed and automated cases, and the eval baselines.
 Anything that could not be read is stored as "not collected" with the reason, never as zero.
+
+## AI summary, fact-checked
+
+The summary at the top of the report is written by Claude through the Claude Code CLI
+(`claude -p` with `CLAUDE_CODE_OAUTH_TOKEN`, so no API key and no per-use billing). Claude gets
+the week's facts written exactly as the report writes them. The build fails if the summary
+states any number that isn't in those facts, such as a sum, a difference or a rounding the model
+made up. Each summary is stored in `data/summaries/<week>.json` together with its facts, so it
+can be audited, and the report shows it only while those facts are unchanged.
+
+```sh
+CLAUDE_CODE_OAUTH_TOKEN=... npm run summarize
+```
 
 ## License
 
