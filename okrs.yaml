@@ -1,0 +1,30 @@
+# Quality OKRs (REQ-OKR-001). Progress is computed from the weekly metrics, never typed by hand.
+# kind "move": from baseline to target. kind "hold": must stay at or past target every week.
+quarter: 2027-Q1
+
+objectives:
+  - id: O1
+    title: Ship faster without breaking things
+    keyResults:
+      - { id: KR1.1, title: Median lead time for changes under 1 day, metric: lead-time-hours, kind: hold, direction: atMost, target: 24 }
+      - { id: KR1.2, title: Change failure rate under 15%, metric: change-failure-rate, kind: hold, direction: atMost, target: 0.15 }
+
+  - id: O2
+    title: Trust our test signal
+    keyResults:
+      - { id: KR2.1, title: Flaky rate under 5%, metric: flaky-rate, kind: hold, direction: atMost, target: 0.05 }
+      - { id: KR2.2, title: Main branch restored in under 2 hours, metric: time-to-restore-hours, kind: hold, direction: atMost, target: 2 }
+
+  - id: O3
+    title: Automate what matters
+    keyResults:
+      # 42 of 130 designed cases automated on 2026-12-20; the target is 80 of 130.
+      - { id: KR3.1, title: Automate 80 of 130 designed cases, metric: automation-coverage, kind: move, baseline: 0.323, target: 0.615 }
+
+  - id: O4
+    title: Ship AI features with evidence
+    keyResults:
+      # 0.844 is the committed answer baseline in qa-ai-evals.
+      - { id: KR4.1, title: Answer pass rate at or above baseline every week, metric: answer-pass-rate, kind: hold, direction: atLeast, target: 0.844 }
+      # 0.6 is the agreement qa-ai-evals needs before it trusts its LLM judge.
+      - { id: KR4.2, title: Raise LLM judge agreement from 0.26 to 0.6 kappa, metric: judge-kappa, kind: move, baseline: 0.26, target: 0.6 }
