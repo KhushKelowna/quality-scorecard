@@ -1,0 +1,1413 @@
+{
+  "week": "2026-W52",
+  "collectedAt": "2026-12-21T13:40:40.852Z",
+  "partial": true,
+  "repos": [
+    {
+      "owner": "KhushKelowna",
+      "name": "flaky-test-radar",
+      "role": "app",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "flaky-test-radar-e2e",
+      "role": "automation",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "spec-to-test-cases",
+      "role": "test-design",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-ai-evals",
+      "role": "evals",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-radar-mcp",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "qa-team-kit",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    },
+    {
+      "owner": "KhushKelowna",
+      "name": "quality-scorecard",
+      "role": "tooling",
+      "pullRequests": {
+        "collected": true,
+        "items": []
+      },
+      "ciRuns": {
+        "collected": true,
+        "workflow": "ci.yml",
+        "items": []
+      },
+      "escapedDefects": {
+        "tracked": false
+      }
+    }
+  ],
+  "radar": {
+    "collected": true,
+    "readAt": "2026-12-21T13:40:40.852Z",
+    "tests": [
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000608jswwdsmetd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000508jsccheu3pr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000e08jsvnzpjfzq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000f08jsij49d1mx",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000g08js4m00xk19",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000h08js6g4g9lei",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000i08js9efkv738",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000d08jsjdkqa8x5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000j08jsyef38xfh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000k08jsqku8e0q1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000l08js2o0pvfe6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000m08js5xj19966",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000n08jszl1nkbng",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000o08jsu898ul9p",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000208jssbukk0zc",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6a000008js65d80xha",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000108jsj6nmg4r2",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001a08jskahp940k",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001808jsd9k3niw4",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001908js89mq3oeq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001708jsfn035r7p",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001d08jsy3cmsv7a",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001c08jsxwxixehi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001b08jsa14xtw1y",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000708jsapnl3atz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000c08js1sb33wnt",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000b08jsiwfn2cgd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000a08jssmx5hbmi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000808jslydtjjx6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000908js30zr8a4j",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000v08jsd4xc5g4m",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000s08js6hn8mwd5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000p08jsjspapykh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000w08jslrj3whlr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000x08jslzyt0aok",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000q08jsfri7qcv9",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000r08jsn962oosr",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000t08jswye1icsa",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000u08jsdi4y377h",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000y08jszv5c6h8q",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001308jswe0v6zy2",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001408jsmca2j7gh",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001508jsesrtlm3v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n001008jsv3fhyt0q",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001108js8qvga9ht",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000z08jsylkwzj10",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001208jsyctf5na0",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001608jsqorrqcw8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001n08jsncj09wq3",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001o08js9d02hrcf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001r08jspsk3lz7x",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001s08jsg6cspkms",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001u08js7sqanc5z",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001t08jsnn5f6utz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001v08jsye4fwg5v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001w08js0qzal3sk",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001q08js6z5pfl0z",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001p08jsl4fkjjuf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001x08jsr7x5ytaq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000408js8rbsf4p1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6n000308js7g7w4ach",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001i08jsemq8copn",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001f08js7lv474ic",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001e08jsldq89xpa",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001g08jsnq3sxpf5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001h08jsglkckop6",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001g08iij29l00tg",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001f08iitv1ipiyq",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001e08iil4drh9k8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005a08jsxfhvtp0e",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005808jsv1mw2x2n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4z5xl005908js55g0lobn",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001j08js56s1z7zy",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001k08js5gawv14m",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001l08js3gusucxf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs4sy6o001m08js7t0d5fdl",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001i08ii2jnye3qo",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001j08iigvna1txu",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar",
+        "testId": "cmxs9wrya001h08iieaymjx0v",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000e08l3w8ke4jjx",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000f08l3lwicm2qe",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000g08l3wfdj2l7o",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000h08l3v82ggf0n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000i08l3xmn3d2tu",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000j08l3o9uyaytf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000w08l3w0ztelec",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000x08l3ci389ynd",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000y08l3haybvs7n",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000z08l33faz1u2e",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000l08l3q6s0qbqc",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000n08l3rl7si66w",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000o08l3oqarngbb",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000p08l31nzefywv",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000q08l3a0ajbfd1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i001008l3osdqf9p5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000m08l3w7ercf67",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i001108l3v3h12flo",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000d08l3ujb8788u",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000k08l3ate1a2xt",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000s08l34szxyjvz",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000808l3pzu785t0",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000t08l37nd0gngy",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000u08l3zvevx8in",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3i000v08l3pyus33u8",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000008l3jxqxkah1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000108l346uupu84",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000208l3sdxdufhf",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000308l3dl6skcxb",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000408l38j74g1b1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000508l3xf0df2iv",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000908l3o3lx51ol",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000608l3gzserggi",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000708l38c5gecv5",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000a08l3yxgicwp1",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000b08l3gyww9m98",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000c08l3afoe0uad",
+        "score": null,
+        "label": null
+      },
+      {
+        "project": "flaky-test-radar-e2e",
+        "testId": "cmxtiik3h000r08l32i9wf4nq",
+        "score": null,
+        "label": null
+      }
+    ]
+  },
+  "automation": {
+    "collected": true,
+    "commit": "5467295804630115be996d3c5802c8dcb4224a60",
+    "designed": [
+      {
+        "id": "TC-DASH-001",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-003",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-DASH-004",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-006",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-007",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-DASH-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-010",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-011",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-DASH-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-013",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-014",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-015",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-DASH-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-DASH-019",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-003",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-004",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-GEN-005",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-GEN-007",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-002",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-003",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-007",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-009",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-010",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-012",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-014",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-015",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-019",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-020",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-021",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-022",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-023",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-024",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-025",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-026",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-027",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-028",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-029",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-030",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-031",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-032",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-033",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-034",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-035",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-036",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-037",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-038",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-039",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-040",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-041",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-042",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-043",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-044",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-045",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-046",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-047",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-048",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-INGEST-049",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-050",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-051",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-052",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-053",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-INGEST-054",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-055",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-056",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-INGEST-057",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-002",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-003",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-007",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-MOB-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-010",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-014",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-015",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-MOB-016",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-MOB-017",
+        "priority": "P3"
+      },
+      {
+        "id": "TC-MOB-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-001",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-002",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-003",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-004",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-005",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-006",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-007",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-008",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-009",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-010",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-011",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-012",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-013",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-014",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-015",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-016",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-017",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-018",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-019",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-020",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-021",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-022",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-023",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-024",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-025",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-026",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-027",
+        "priority": "P1"
+      },
+      {
+        "id": "TC-SCORE-028",
+        "priority": "P2"
+      },
+      {
+        "id": "TC-SCORE-029",
+        "priority": "P2"
+      }
+    ],
+    "automated": [
+      "TC-DASH-001",
+      "TC-DASH-002",
+      "TC-DASH-003",
+      "TC-DASH-004",
+      "TC-DASH-005",
+      "TC-DASH-006",
+      "TC-DASH-007",
+      "TC-DASH-008",
+      "TC-DASH-009",
+      "TC-DASH-010",
+      "TC-DASH-011",
+      "TC-DASH-012",
+      "TC-DASH-013",
+      "TC-DASH-014",
+      "TC-DASH-015",
+      "TC-DASH-016",
+      "TC-DASH-017",
+      "TC-DASH-018",
+      "TC-DASH-019",
+      "TC-GEN-001",
+      "TC-GEN-002",
+      "TC-GEN-003",
+      "TC-GEN-005",
+      "TC-GEN-006",
+      "TC-GEN-007",
+      "TC-INGEST-002",
+      "TC-INGEST-003",
+      "TC-INGEST-010",
+      "TC-MOB-001",
+      "TC-MOB-002",
+      "TC-MOB-004",
+      "TC-MOB-008",
+      "TC-MOB-009",
+      "TC-MOB-010",
+      "TC-MOB-011",
+      "TC-MOB-012",
+      "TC-MOB-013",
+      "TC-MOB-014",
+      "TC-MOB-015",
+      "TC-MOB-016",
+      "TC-MOB-017",
+      "TC-SCORE-005"
+    ]
+  },
+  "evals": {
+    "collected": true,
+    "commit": "0ffa05feeed9cebeaa3bfcc47883570f812b2bac",
+    "retrievalHitAt5": 0.943,
+    "answerPassRate": 0.844,
+    "agentPassRate": 1,
+    "designerCoverage": 0.979,
+    "judgeKappa": 0.26
+  }
+}
