@@ -18,7 +18,8 @@ Part of the AI-first QA lab:
 [flaky-test-radar-e2e](https://github.com/KhushKelowna/flaky-test-radar-e2e) (automation and self-healing) ·
 [qa-radar-mcp](https://github.com/KhushKelowna/qa-radar-mcp) (MCP server) ·
 [qa-team-kit](https://github.com/KhushKelowna/qa-team-kit) (Claude Code plugin) ·
-[qa-ai-evals](https://github.com/KhushKelowna/qa-ai-evals) (AI evaluations).
+[qa-ai-evals](https://github.com/KhushKelowna/qa-ai-evals) (AI evaluations) ·
+[cloud-test-grid](https://github.com/KhushKelowna/cloud-test-grid) (parallel runs, AWS IaC).
 
 ## What it measures
 
