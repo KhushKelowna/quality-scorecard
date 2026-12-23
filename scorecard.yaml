@@ -10,6 +10,7 @@ radar:
     - flaky-test-radar
     - flaky-test-radar-e2e
     - qa-ai-evals
+    - cloud-test-grid
 
 repos:
   - { owner: KhushKelowna, name: flaky-test-radar, role: app }
