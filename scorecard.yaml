@@ -11,6 +11,7 @@ radar:
     - flaky-test-radar-e2e
     - qa-ai-evals
     - cloud-test-grid
+    - qa-agent-redteam
 
 repos:
   - { owner: KhushKelowna, name: flaky-test-radar, role: app }
@@ -21,6 +22,7 @@ repos:
   - { owner: KhushKelowna, name: qa-team-kit, role: tooling }
   - { owner: KhushKelowna, name: quality-scorecard, role: tooling }
   - { owner: KhushKelowna, name: cloud-test-grid, role: tooling }
+  - { owner: KhushKelowna, name: qa-agent-redteam, role: tooling }
 
 # Numbers that are estimated, not measured (REQ-CFG-002). The report shows them next to test ROI.
 assumptions:
