@@ -19,7 +19,8 @@ Part of the AI-first QA lab:
 [qa-radar-mcp](https://github.com/KhushKelowna/qa-radar-mcp) (MCP server) ·
 [qa-team-kit](https://github.com/KhushKelowna/qa-team-kit) (Claude Code plugin) ·
 [qa-ai-evals](https://github.com/KhushKelowna/qa-ai-evals) (AI evaluations) ·
-[cloud-test-grid](https://github.com/KhushKelowna/cloud-test-grid) (parallel runs, AWS IaC).
+[cloud-test-grid](https://github.com/KhushKelowna/cloud-test-grid) (parallel runs, AWS IaC) ·
+[qa-agent-redteam](https://github.com/KhushKelowna/qa-agent-redteam) (agent security tests).
 
 ## What it measures
 
